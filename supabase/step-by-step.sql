@@ -1,0 +1,2 @@
+-- 第1步：启用UUID扩展
+CREATE EXTENSION IF NOT EXISTS "uuid-ossp";
